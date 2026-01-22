@@ -19,7 +19,7 @@ spring:
   activemq:
     broker-url: tcp://localhost:61616
     user: admin
-    password: admin
+    password: xxxsamexxx
 
 ems:
   queue:
@@ -28,6 +28,6 @@ ems:
   notifications:
     enabled: true
     slack:
-      webhook-url: "https://hooks.slack.com/services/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"
+      webhook-url: ""
       username: "EMS Bot"
       icon-emoji: ":busts_in_silhouette:"
