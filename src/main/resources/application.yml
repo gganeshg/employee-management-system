@@ -1,0 +1,33 @@
+server:
+  port: 8080
+
+spring:
+  datasource:
+    url: jdbc:h2:mem:emsdb;DB_CLOSE_DELAY=-1;MODE=PostgreSQL
+    driverClassName: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+  h2:
+    console:
+      enabled: true
+
+  activemq:
+    broker-url: tcp://localhost:61616
+    user: admin
+    password: admin
+
+ems:
+  queue:
+    employee-events: queue.employee.events
+
+  notifications:
+    enabled: true
+    slack:
+      webhook-url: "https://hooks.slack.com/services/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"
+      username: "EMS Bot"
+      icon-emoji: ":busts_in_silhouette:"
